@@ -1,0 +1,320 @@
+{
+  "task": "protein class prediction on frozen CheMLT-F segment-A embeddings",
+  "classes": [
+    "GPCR",
+    "enzyme",
+    "epigenetic regulator",
+    "kinase",
+    "nuclear receptor"
+  ],
+  "n": 720,
+  "input_dimensions": 768,
+  "folds": 5,
+  "fold_assignment": "deterministic greedy class-balanced groups; saved MMseqs2 cluster IDs",
+  "seed": 42,
+  "training": {
+    "network": "768 inputs -> 64 ReLU hidden units -> 5 logits",
+    "optimizer": "full-batch gradient descent",
+    "epochs": 250,
+    "learning_rate": 0.15,
+    "l2": 0.0001,
+    "loss": "inverse-frequency-weighted cross entropy",
+    "trainable_encoder": false,
+    "selection": "fixed settings, no test-fold tuning"
+  },
+  "fold_metrics": [
+    {
+      "fold": 1,
+      "train": 574,
+      "test": 146,
+      "class_counts": {
+        "GPCR": 23,
+        "enzyme": 51,
+        "epigenetic regulator": 10,
+        "kinase": 58,
+        "nuclear receptor": 4
+      },
+      "mlp": {
+        "balanced_accuracy": 0.8582014874915483,
+        "accuracy": 0.863013698630137
+      },
+      "linear_softmax": {
+        "balanced_accuracy": 0.8248816768086545,
+        "accuracy": 0.8287671232876712
+      },
+      "majority": {
+        "balanced_accuracy": 0.2,
+        "accuracy": 0.3972602739726027
+      }
+    },
+    {
+      "fold": 2,
+      "train": 577,
+      "test": 143,
+      "class_counts": {
+        "GPCR": 19,
+        "enzyme": 51,
+        "epigenetic regulator": 10,
+        "kinase": 59,
+        "nuclear receptor": 4
+      },
+      "mlp": {
+        "balanced_accuracy": 0.8606609994577671,
+        "accuracy": 0.8671328671328671
+      },
+      "linear_softmax": {
+        "balanced_accuracy": 0.8466986759021182,
+        "accuracy": 0.8741258741258742
+      },
+      "majority": {
+        "balanced_accuracy": 0.2,
+        "accuracy": 0.4125874125874126
+      }
+    },
+    {
+      "fold": 3,
+      "train": 578,
+      "test": 142,
+      "class_counts": {
+        "GPCR": 18,
+        "enzyme": 51,
+        "epigenetic regulator": 10,
+        "kinase": 59,
+        "nuclear receptor": 4
+      },
+      "mlp": {
+        "balanced_accuracy": 0.8199135925556662,
+        "accuracy": 0.8450704225352113
+      },
+      "linear_softmax": {
+        "balanced_accuracy": 0.7756530408773679,
+        "accuracy": 0.7887323943661971
+      },
+      "majority": {
+        "balanced_accuracy": 0.2,
+        "accuracy": 0.4154929577464789
+      }
+    },
+    {
+      "fold": 4,
+      "train": 577,
+      "test": 143,
+      "class_counts": {
+        "GPCR": 18,
+        "enzyme": 51,
+        "epigenetic regulator": 10,
+        "kinase": 59,
+        "nuclear receptor": 5
+      },
+      "mlp": {
+        "balanced_accuracy": 0.8172814888667332,
+        "accuracy": 0.8531468531468531
+      },
+      "linear_softmax": {
+        "balanced_accuracy": 0.7938916583582586,
+        "accuracy": 0.8391608391608392
+      },
+      "majority": {
+        "balanced_accuracy": 0.2,
+        "accuracy": 0.4125874125874126
+      }
+    },
+    {
+      "fold": 5,
+      "train": 574,
+      "test": 146,
+      "class_counts": {
+        "GPCR": 18,
+        "enzyme": 51,
+        "epigenetic regulator": 10,
+        "kinase": 59,
+        "nuclear receptor": 8
+      },
+      "mlp": {
+        "balanced_accuracy": 0.9017082087072117,
+        "accuracy": 0.8835616438356164
+      },
+      "linear_softmax": {
+        "balanced_accuracy": 0.8701362578929878,
+        "accuracy": 0.821917808219178
+      },
+      "majority": {
+        "balanced_accuracy": 0.2,
+        "accuracy": 0.4041095890410959
+      }
+    }
+  ],
+  "pooled_out_of_fold": {
+    "mlp": {
+      "balanced_accuracy": 0.8540290116046417,
+      "accuracy": 0.8625,
+      "recall_by_class": {
+        "GPCR": 0.9375,
+        "enzyme": 0.7568627450980392,
+        "epigenetic regulator": 0.66,
+        "kinase": 0.95578231292517,
+        "nuclear receptor": 0.96
+      }
+    },
+    "linear_softmax": {
+      "balanced_accuracy": 0.8246942777110846,
+      "accuracy": 0.8305555555555556,
+      "recall_by_class": {
+        "GPCR": 0.9583333333333334,
+        "enzyme": 0.7607843137254902,
+        "epigenetic regulator": 0.56,
+        "kinase": 0.8843537414965986,
+        "nuclear receptor": 0.96
+      }
+    },
+    "majority": {
+      "balanced_accuracy": 0.2,
+      "accuracy": 0.4083333333333333,
+      "recall_by_class": {
+        "GPCR": 0.0,
+        "enzyme": 0.0,
+        "epigenetic regulator": 0.0,
+        "kinase": 1.0,
+        "nuclear receptor": 0.0
+      }
+    }
+  },
+  "training_loss": {
+    "1": [
+      {
+        "epoch": 1,
+        "weighted_cross_entropy": 1.5971843004226685
+      },
+      {
+        "epoch": 50,
+        "weighted_cross_entropy": 1.2689608335494995
+      },
+      {
+        "epoch": 100,
+        "weighted_cross_entropy": 0.8720409870147705
+      },
+      {
+        "epoch": 150,
+        "weighted_cross_entropy": 0.625206708908081
+      },
+      {
+        "epoch": 200,
+        "weighted_cross_entropy": 0.49558404088020325
+      },
+      {
+        "epoch": 250,
+        "weighted_cross_entropy": 0.42270365357398987
+      }
+    ],
+    "2": [
+      {
+        "epoch": 1,
+        "weighted_cross_entropy": 1.6278234720230103
+      },
+      {
+        "epoch": 50,
+        "weighted_cross_entropy": 1.2672175168991089
+      },
+      {
+        "epoch": 100,
+        "weighted_cross_entropy": 0.8180136680603027
+      },
+      {
+        "epoch": 150,
+        "weighted_cross_entropy": 0.5644472241401672
+      },
+      {
+        "epoch": 200,
+        "weighted_cross_entropy": 0.44065922498703003
+      },
+      {
+        "epoch": 250,
+        "weighted_cross_entropy": 0.3728056848049164
+      }
+    ],
+    "3": [
+      {
+        "epoch": 1,
+        "weighted_cross_entropy": 1.6117881536483765
+      },
+      {
+        "epoch": 50,
+        "weighted_cross_entropy": 1.2110313177108765
+      },
+      {
+        "epoch": 100,
+        "weighted_cross_entropy": 0.7796725630760193
+      },
+      {
+        "epoch": 150,
+        "weighted_cross_entropy": 0.5565798878669739
+      },
+      {
+        "epoch": 200,
+        "weighted_cross_entropy": 0.4517733156681061
+      },
+      {
+        "epoch": 250,
+        "weighted_cross_entropy": 0.3931480050086975
+      }
+    ],
+    "4": [
+      {
+        "epoch": 1,
+        "weighted_cross_entropy": 1.6072331666946411
+      },
+      {
+        "epoch": 50,
+        "weighted_cross_entropy": 1.2477551698684692
+      },
+      {
+        "epoch": 100,
+        "weighted_cross_entropy": 0.8323903679847717
+      },
+      {
+        "epoch": 150,
+        "weighted_cross_entropy": 0.5959874987602234
+      },
+      {
+        "epoch": 200,
+        "weighted_cross_entropy": 0.47309496998786926
+      },
+      {
+        "epoch": 250,
+        "weighted_cross_entropy": 0.40267834067344666
+      }
+    ],
+    "5": [
+      {
+        "epoch": 1,
+        "weighted_cross_entropy": 1.608458161354065
+      },
+      {
+        "epoch": 50,
+        "weighted_cross_entropy": 1.24592924118042
+      },
+      {
+        "epoch": 100,
+        "weighted_cross_entropy": 0.8506176471710205
+      },
+      {
+        "epoch": 150,
+        "weighted_cross_entropy": 0.6171538233757019
+      },
+      {
+        "epoch": 200,
+        "weighted_cross_entropy": 0.4968794584274292
+      },
+      {
+        "epoch": 250,
+        "weighted_cross_entropy": 0.4280124306678772
+      }
+    ]
+  },
+  "limitations": [
+    "Clusters and labels are reused from the prior analysis and their original source data is not included.",
+    "Protein indices must correspond to the saved embedding array; this was not independently verified against the missing sequences.",
+    "Grouped folds do not guarantee all cross-fold pairs have less than 30% identity.",
+    "No independent external test set; pretrained encoder overlap with BindingDB is unknown."
+  ]
+}
