@@ -1,0 +1,11 @@
+huggingface-hub==0.36.2
+ipykernel==6.31.0
+matplotlib==3.9.4
+numpy==2.0.0
+pandas==2.3.3
+rdkit==2025.9.2
+safetensors==0.7.0
+scikit-learn==1.6.1
+scipy==1.13.1
+torch==2.8.0
+transformers==4.57.6

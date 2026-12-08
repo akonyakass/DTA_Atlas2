@@ -1,0 +1,364 @@
+{
+  "input": "/Users/aiganym/Desktop/dta atlas 2/BindingDB_5000_matched_pairs/pairs.csv",
+  "n_proteins": 985,
+  "embedding_dim": 1536,
+  "k": 5,
+  "cosine_offdiag_mean": 0.5429472327232361,
+  "cosine_offdiag_sd": 0.19296681880950928,
+  "cosine_segment_a_offdiag_mean": 0.2667001783847809,
+  "cosine_segment_a_offdiag_sd": 0.20941318571567535,
+  "proteins_using_second_segment": 130,
+  "n_short_one_segment": 855,
+  "n_long_two_segments": 130,
+  "segment_b_sd_across_short_proteins": 4.433353751664981e-06,
+  "separation": [
+    {
+      "level": "group",
+      "group": "ALL",
+      "embedding": "1536-d",
+      "n": 751,
+      "n_classes": 7,
+      "knn_agreement": 0.8282290279627164,
+      "majority_baseline": 0.3914780292942743,
+      "shuffle_chance": 0.29054327563249005,
+      "shuffle_p95": 0.3036085219707057,
+      "mean_knn_cosine": 0.8224669098854065
+    },
+    {
+      "level": "group",
+      "group": "ALL",
+      "embedding": "segment A",
+      "n": 751,
+      "n_classes": 7,
+      "knn_agreement": 0.8372836218375499,
+      "majority_baseline": 0.3914780292942743,
+      "shuffle_chance": 0.29027696404793607,
+      "shuffle_p95": 0.3020239680426099,
+      "mean_knn_cosine": 0.7201395630836487
+    },
+    {
+      "level": "subgroup",
+      "group": "GPCR",
+      "embedding": "1536-d",
+      "n": 93,
+      "n_classes": 2,
+      "knn_agreement": 0.967741935483871,
+      "majority_baseline": 0.946236559139785,
+      "shuffle_chance": 0.8974838709677418,
+      "shuffle_p95": 0.9247311827956989,
+      "mean_knn_cosine": 0.8807112574577332
+    },
+    {
+      "level": "subgroup",
+      "group": "GPCR",
+      "embedding": "segment A",
+      "n": 93,
+      "n_classes": 2,
+      "knn_agreement": 0.967741935483871,
+      "majority_baseline": 0.946236559139785,
+      "shuffle_chance": 0.8973333333333332,
+      "shuffle_p95": 0.9226881720430108,
+      "mean_knn_cosine": 0.7627087235450745
+    },
+    {
+      "level": "subgroup",
+      "group": "enzyme",
+      "embedding": "1536-d",
+      "n": 150,
+      "n_classes": 17,
+      "knn_agreement": 0.4013333333333333,
+      "majority_baseline": 0.10666666666666667,
+      "shuffle_chance": 0.06549333333333335,
+      "shuffle_p95": 0.07733333333333334,
+      "mean_knn_cosine": 0.8232344388961792
+    },
+    {
+      "level": "subgroup",
+      "group": "enzyme",
+      "embedding": "segment A",
+      "n": 150,
+      "n_classes": 17,
+      "knn_agreement": 0.396,
+      "majority_baseline": 0.10666666666666667,
+      "shuffle_chance": 0.06507999999999999,
+      "shuffle_p95": 0.07733333333333334,
+      "mean_knn_cosine": 0.7126327157020569
+    },
+    {
+      "level": "subgroup",
+      "group": "epigenetic regulator",
+      "embedding": "1536-d",
+      "n": 20,
+      "n_classes": 3,
+      "knn_agreement": 0.57,
+      "majority_baseline": 0.4,
+      "shuffle_chance": 0.3429999999999999,
+      "shuffle_p95": 0.41,
+      "mean_knn_cosine": 0.7134636640548706
+    },
+    {
+      "level": "subgroup",
+      "group": "epigenetic regulator",
+      "embedding": "segment A",
+      "n": 20,
+      "n_classes": 3,
+      "knn_agreement": 0.66,
+      "majority_baseline": 0.4,
+      "shuffle_chance": 0.34790000000000004,
+      "shuffle_p95": 0.42049999999999993,
+      "mean_knn_cosine": 0.6332493424415588
+    },
+    {
+      "level": "subgroup",
+      "group": "kinase",
+      "embedding": "1536-d",
+      "n": 291,
+      "n_classes": 8,
+      "knn_agreement": 0.6687285223367697,
+      "majority_baseline": 0.28865979381443296,
+      "shuffle_chance": 0.1679312714776632,
+      "shuffle_p95": 0.18560137457044673,
+      "mean_knn_cosine": 0.7807692885398865
+    },
+    {
+      "level": "subgroup",
+      "group": "kinase",
+      "embedding": "segment A",
+      "n": 291,
+      "n_classes": 8,
+      "knn_agreement": 0.6721649484536083,
+      "majority_baseline": 0.28865979381443296,
+      "shuffle_chance": 0.1681718213058419,
+      "shuffle_p95": 0.1849828178694158,
+      "mean_knn_cosine": 0.667417049407959
+    },
+    {
+      "level": "subgroup",
+      "group": "nuclear receptor",
+      "embedding": "1536-d",
+      "n": 21,
+      "n_classes": 2,
+      "knn_agreement": 0.8095238095238095,
+      "majority_baseline": 0.7142857142857143,
+      "shuffle_chance": 0.5934285714285714,
+      "shuffle_p95": 0.6576190476190475,
+      "mean_knn_cosine": 0.9396306872367859
+    },
+    {
+      "level": "subgroup",
+      "group": "nuclear receptor",
+      "embedding": "segment A",
+      "n": 21,
+      "n_classes": 2,
+      "knn_agreement": 0.8095238095238095,
+      "majority_baseline": 0.7142857142857143,
+      "shuffle_chance": 0.5934285714285714,
+      "shuffle_p95": 0.6576190476190475,
+      "mean_knn_cosine": 0.8800622820854187
+    }
+  ],
+  "n_labelled": 751,
+  "by_label_type": [
+    {
+      "label_type": "group",
+      "n": 751,
+      "n_classes": 7,
+      "k": 1,
+      "agreement_cosine": 0.8881491344873502,
+      "agreement_euclidean": 0.8881491344873502,
+      "chance": 0.29077230359520634,
+      "chance_p95": 0.3169107856191744
+    },
+    {
+      "label_type": "group",
+      "n": 751,
+      "n_classes": 7,
+      "k": 5,
+      "agreement_cosine": 0.8282290279627164,
+      "agreement_euclidean": 0.8298268974700399,
+      "chance": 0.29054327563249005,
+      "chance_p95": 0.3036085219707057
+    },
+    {
+      "label_type": "group",
+      "n": 751,
+      "n_classes": 7,
+      "k": 10,
+      "agreement_cosine": 0.7908122503328895,
+      "agreement_euclidean": 0.792676431424767,
+      "chance": 0.29087882822902794,
+      "chance_p95": 0.2994806924101198
+    },
+    {
+      "label_type": "subgroup",
+      "n": 751,
+      "n_classes": 126,
+      "k": 1,
+      "agreement_cosine": 0.6324900133155792,
+      "agreement_euclidean": 0.6338215712383488,
+      "chance": 0.04320905459387484,
+      "chance_p95": 0.0533288948069241
+    },
+    {
+      "label_type": "subgroup",
+      "n": 751,
+      "n_classes": 126,
+      "k": 5,
+      "agreement_cosine": 0.47163781624500667,
+      "agreement_euclidean": 0.4729693741677763,
+      "chance": 0.04329161118508655,
+      "chance_p95": 0.048748335552596535
+    },
+    {
+      "label_type": "subgroup",
+      "n": 751,
+      "n_classes": 126,
+      "k": 10,
+      "agreement_cosine": 0.396271637816245,
+      "agreement_euclidean": 0.3968042609853529,
+      "chance": 0.04297736351531291,
+      "chance_p95": 0.04635153129161118
+    },
+    {
+      "label_type": "uniprot_family",
+      "n": 892,
+      "n_classes": 272,
+      "k": 1,
+      "agreement_cosine": 0.6165919282511211,
+      "agreement_euclidean": 0.6177130044843049,
+      "chance": 0.12004484304932733,
+      "chance_p95": 0.13458520179372196
+    },
+    {
+      "label_type": "uniprot_family",
+      "n": 892,
+      "n_classes": 272,
+      "k": 5,
+      "agreement_cosine": 0.4993273542600897,
+      "agreement_euclidean": 0.5011210762331838,
+      "chance": 0.11831614349775783,
+      "chance_p95": 0.1271860986547085
+    },
+    {
+      "label_type": "uniprot_family",
+      "n": 892,
+      "n_classes": 272,
+      "k": 10,
+      "agreement_cosine": 0.44114349775784756,
+      "agreement_euclidean": 0.4422645739910314,
+      "chance": 0.1183957399103139,
+      "chance_p95": 0.12500560538116592
+    },
+    {
+      "label_type": "pfam1",
+      "n": 971,
+      "n_classes": 418,
+      "k": 1,
+      "agreement_cosine": 0.490216271884655,
+      "agreement_euclidean": 0.490216271884655,
+      "chance": 0.028692070030895973,
+      "chance_p95": 0.038156539649845514
+    },
+    {
+      "label_type": "pfam1",
+      "n": 971,
+      "n_classes": 418,
+      "k": 5,
+      "agreement_cosine": 0.3219361483007209,
+      "agreement_euclidean": 0.32214212152420185,
+      "chance": 0.028383110195674563,
+      "chance_p95": 0.03276004119464469
+    },
+    {
+      "label_type": "pfam1",
+      "n": 971,
+      "n_classes": 418,
+      "k": 10,
+      "agreement_cosine": 0.25870236869207003,
+      "agreement_euclidean": 0.25911431513903194,
+      "chance": 0.028628218331616894,
+      "chance_p95": 0.03182801235839341
+    },
+    {
+      "label_type": "ec3",
+      "n": 580,
+      "n_classes": 78,
+      "k": 1,
+      "agreement_cosine": 0.6293103448275862,
+      "agreement_euclidean": 0.6310344827586207,
+      "chance": 0.14400000000000002,
+      "chance_p95": 0.16724137931034483
+    },
+    {
+      "label_type": "ec3",
+      "n": 580,
+      "n_classes": 78,
+      "k": 5,
+      "agreement_cosine": 0.506896551724138,
+      "agreement_euclidean": 0.5106896551724138,
+      "chance": 0.14531724137931032,
+      "chance_p95": 0.15691379310344827
+    },
+    {
+      "label_type": "ec3",
+      "n": 580,
+      "n_classes": 78,
+      "k": 10,
+      "agreement_cosine": 0.4379310344827586,
+      "agreement_euclidean": 0.4386206896551724,
+      "chance": 0.14542758620689653,
+      "chance_p95": 0.15367241379310345
+    }
+  ],
+  "tightness": [
+    {
+      "group": "nuclear receptor",
+      "n": 25,
+      "mean_within_cosine": 0.909120500087738,
+      "mean_to_rest_cosine": 0.5924997329711914,
+      "separation": 0.31662076711654663
+    },
+    {
+      "group": "GPCR",
+      "n": 96,
+      "mean_within_cosine": 0.8011961579322815,
+      "mean_to_rest_cosine": 0.5755017399787903,
+      "separation": 0.2256944179534912
+    },
+    {
+      "group": "transporter",
+      "n": 12,
+      "mean_within_cosine": 0.754425048828125,
+      "mean_to_rest_cosine": 0.5939541459083557,
+      "separation": 0.1604709029197693
+    },
+    {
+      "group": "enzyme",
+      "n": 255,
+      "mean_within_cosine": 0.6749078631401062,
+      "mean_to_rest_cosine": 0.563639223575592,
+      "separation": 0.11126863956451416
+    },
+    {
+      "group": "ion channel",
+      "n": 19,
+      "mean_within_cosine": 0.5845277905464172,
+      "mean_to_rest_cosine": 0.5130727291107178,
+      "separation": 0.07145506143569946
+    },
+    {
+      "group": "epigenetic regulator",
+      "n": 50,
+      "mean_within_cosine": 0.5565274953842163,
+      "mean_to_rest_cosine": 0.5255918502807617,
+      "separation": 0.03093564510345459
+    },
+    {
+      "group": "kinase",
+      "n": 294,
+      "mean_within_cosine": 0.43623700737953186,
+      "mean_to_rest_cosine": 0.4740358591079712,
+      "separation": -0.03779885172843933
+    }
+  ]
+}

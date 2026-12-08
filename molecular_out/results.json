@@ -1,0 +1,187 @@
+{
+  "n_molecules": 3998,
+  "n_scaffolds": 2691,
+  "encoder_cosine_mean": 0.10556020587682724,
+  "encoder_vs_tanimoto": [
+    {
+      "fingerprint": "ECFP4",
+      "spearman_vs_encoder_cosine": 0.3056521664798284,
+      "top5_neighbour_overlap": 0.3974987493746874,
+      "mean_tanimoto": 0.1152430847287178
+    },
+    {
+      "fingerprint": "ECFP6",
+      "spearman_vs_encoder_cosine": 0.29786869881098993,
+      "top5_neighbour_overlap": 0.38929464732366187,
+      "mean_tanimoto": 0.09080133587121964
+    },
+    {
+      "fingerprint": "FCFP4",
+      "spearman_vs_encoder_cosine": 0.32571843726271027,
+      "top5_neighbour_overlap": 0.38259129564782396,
+      "mean_tanimoto": 0.1472405642271042
+    },
+    {
+      "fingerprint": "RDKit",
+      "spearman_vs_encoder_cosine": 0.1992863501330919,
+      "top5_neighbour_overlap": 0.3387693846923462,
+      "mean_tanimoto": 0.3496040105819702
+    },
+    {
+      "fingerprint": "MACCS",
+      "spearman_vs_encoder_cosine": 0.23079419516439756,
+      "top5_neighbour_overlap": 0.34222111055527765,
+      "mean_tanimoto": 0.4355936050415039
+    },
+    {
+      "fingerprint": "AtomPair",
+      "spearman_vs_encoder_cosine": 0.29964842867170194,
+      "top5_neighbour_overlap": 0.3787893946973487,
+      "mean_tanimoto": 0.2581963837146759
+    }
+  ],
+  "scaffold": [
+    {
+      "space": "CheMLT-F encoder",
+      "n": 747,
+      "n_classes": 87,
+      "knn_agreement": 0.619277108433735,
+      "majority_baseline": 0.06693440428380187,
+      "shuffle_chance": 0.017788487282463187,
+      "shuffle_p95": 0.020763052208835342,
+      "mean_knn_cosine": 0.7577718496322632
+    },
+    {
+      "space": "Tanimoto ECFP4",
+      "n": 747,
+      "n_classes": 87,
+      "knn_agreement": 0.7745649263721552,
+      "majority_baseline": 0.06693440428380187,
+      "shuffle_chance": 0.015261044176706828,
+      "shuffle_p95": 0.015261044176706828,
+      "mean_knn_cosine": 0.652219831943512
+    },
+    {
+      "space": "Tanimoto ECFP6",
+      "n": 747,
+      "n_classes": 87,
+      "knn_agreement": 0.7772423025435073,
+      "majority_baseline": 0.06693440428380187,
+      "shuffle_chance": 0.01713520749665328,
+      "shuffle_p95": 0.01713520749665328,
+      "mean_knn_cosine": 0.5948601961135864
+    },
+    {
+      "space": "Tanimoto FCFP4",
+      "n": 747,
+      "n_classes": 87,
+      "knn_agreement": 0.7641231593038822,
+      "majority_baseline": 0.06693440428380187,
+      "shuffle_chance": 0.01606425702811245,
+      "shuffle_p95": 0.01606425702811245,
+      "mean_knn_cosine": 0.7306004166603088
+    },
+    {
+      "space": "Tanimoto RDKit",
+      "n": 747,
+      "n_classes": 87,
+      "knn_agreement": 0.7994645247657296,
+      "majority_baseline": 0.06693440428380187,
+      "shuffle_chance": 0.014190093708165997,
+      "shuffle_p95": 0.014190093708165997,
+      "mean_knn_cosine": 0.7993549704551697
+    },
+    {
+      "space": "Tanimoto MACCS",
+      "n": 747,
+      "n_classes": 87,
+      "knn_agreement": 0.7153949129852745,
+      "majority_baseline": 0.06693440428380187,
+      "shuffle_chance": 0.014457831325301205,
+      "shuffle_p95": 0.014457831325301205,
+      "mean_knn_cosine": 0.8621610403060913
+    },
+    {
+      "space": "Tanimoto AtomPair",
+      "n": 747,
+      "n_classes": 87,
+      "knn_agreement": 0.7266398929049531,
+      "majority_baseline": 0.06693440428380187,
+      "shuffle_chance": 0.01820615796519411,
+      "shuffle_p95": 0.01820615796519411,
+      "mean_knn_cosine": 0.703703761100769
+    }
+  ],
+  "generic_scaffold": [
+    {
+      "space": "CheMLT-F encoder",
+      "n": 1357,
+      "n_classes": 124,
+      "knn_agreement": 0.5575534266764922,
+      "majority_baseline": 0.051584377302873984,
+      "shuffle_chance": 0.014511422254974206,
+      "shuffle_p95": 0.01658806190125276,
+      "mean_knn_cosine": 0.7282541990280151
+    },
+    {
+      "space": "Tanimoto ECFP4",
+      "n": 1357,
+      "n_classes": 124,
+      "knn_agreement": 0.6402358142962417,
+      "majority_baseline": 0.051584377302873984,
+      "shuffle_chance": 0.01518054532056006,
+      "shuffle_p95": 0.01518054532056006,
+      "mean_knn_cosine": 0.5908750295639038
+    },
+    {
+      "space": "Tanimoto ECFP6",
+      "n": 1357,
+      "n_classes": 124,
+      "knn_agreement": 0.6389093588798821,
+      "majority_baseline": 0.051584377302873984,
+      "shuffle_chance": 0.015770081061164332,
+      "shuffle_p95": 0.015770081061164332,
+      "mean_knn_cosine": 0.5308243036270142
+    },
+    {
+      "space": "Tanimoto FCFP4",
+      "n": 1357,
+      "n_classes": 124,
+      "knn_agreement": 0.6196020633750922,
+      "majority_baseline": 0.051584377302873984,
+      "shuffle_chance": 0.01518054532056006,
+      "shuffle_p95": 0.01518054532056006,
+      "mean_knn_cosine": 0.6637588143348694
+    },
+    {
+      "space": "Tanimoto RDKit",
+      "n": 1357,
+      "n_classes": 124,
+      "knn_agreement": 0.6381724392041267,
+      "majority_baseline": 0.051584377302873984,
+      "shuffle_chance": 0.013706705969049373,
+      "shuffle_p95": 0.013706705969049373,
+      "mean_knn_cosine": 0.7374688982963562
+    },
+    {
+      "space": "Tanimoto MACCS",
+      "n": 1357,
+      "n_classes": 124,
+      "knn_agreement": 0.606337509211496,
+      "majority_baseline": 0.051584377302873984,
+      "shuffle_chance": 0.013117170228445099,
+      "shuffle_p95": 0.013117170228445099,
+      "mean_knn_cosine": 0.8388424515724182
+    },
+    {
+      "space": "Tanimoto AtomPair",
+      "n": 1357,
+      "n_classes": 124,
+      "knn_agreement": 0.6302137067059691,
+      "majority_baseline": 0.051584377302873984,
+      "shuffle_chance": 0.014738393515106854,
+      "shuffle_p95": 0.014738393515106854,
+      "mean_knn_cosine": 0.6605896353721619
+    }
+  ]
+}

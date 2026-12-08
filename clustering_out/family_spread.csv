@@ -1,0 +1,8 @@
+family,n,largest_cluster_share,clusters_spanned
+transporter,12,1.0,1
+nuclear receptor,25,0.96,2
+GPCR,96,0.9166666666666666,2
+ion channel,19,0.8947368421052632,2
+enzyme,255,0.6549019607843137,5
+kinase,294,0.6258503401360545,5
+epigenetic regulator,50,0.5,3

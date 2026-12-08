@@ -1,0 +1,9 @@
+group,pairs,top_target,top_target_pairs,top_target_share
+nuclear receptor,429,Nuclear receptor ROR-gamma,345,0.8041958041958042
+epigenetic regulator,280,Bromodomain-containing protein 4,94,0.3357142857142857
+ion channel,34,Stimulator of interferon genes protein,10,0.29411764705882354
+transporter,29,ATP-dependent translocase ABCB1,7,0.2413793103448276
+GPCR,240,Adenosine receptor A1,26,0.10833333333333334
+enzyme,1402,Prolyl endopeptidase FAP,121,0.08630527817403709
+unassigned,1110,Replicase polyprotein 1ab,90,0.08108108108108109
+kinase,1476,Receptor-type tyrosine-protein kinase FLT3,44,0.02981029810298103

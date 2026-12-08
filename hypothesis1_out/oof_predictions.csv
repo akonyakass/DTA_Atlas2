@@ -1,0 +1,721 @@
+protein_idx,true,predicted,cluster
+2,nuclear receptor,enzyme,0
+4,enzyme,enzyme,1
+5,kinase,kinase,2
+6,enzyme,enzyme,540
+12,kinase,kinase,568
+13,kinase,kinase,568
+14,epigenetic regulator,epigenetic regulator,6
+15,kinase,kinase,568
+16,kinase,kinase,8
+17,epigenetic regulator,epigenetic regulator,13
+19,enzyme,enzyme,291
+20,kinase,kinase,11
+22,enzyme,enzyme,12
+23,epigenetic regulator,enzyme,13
+25,enzyme,enzyme,14
+26,GPCR,enzyme,15
+27,enzyme,epigenetic regulator,16
+29,kinase,kinase,590
+30,kinase,kinase,590
+33,GPCR,GPCR,339
+34,enzyme,enzyme,137
+36,kinase,kinase,232
+37,epigenetic regulator,enzyme,22
+39,kinase,kinase,275
+40,epigenetic regulator,epigenetic regulator,24
+42,enzyme,enzyme,105
+44,kinase,epigenetic regulator,26
+45,enzyme,enzyme,588
+46,kinase,kinase,28
+47,enzyme,enzyme,29
+48,kinase,kinase,30
+49,enzyme,enzyme,31
+50,enzyme,enzyme,32
+52,kinase,kinase,96
+53,enzyme,enzyme,34
+54,enzyme,enzyme,35
+55,enzyme,epigenetic regulator,36
+56,enzyme,enzyme,37
+57,kinase,kinase,38
+58,epigenetic regulator,epigenetic regulator,39
+59,enzyme,enzyme,40
+60,enzyme,enzyme,41
+62,kinase,kinase,42
+63,enzyme,enzyme,43
+64,enzyme,enzyme,44
+68,kinase,kinase,45
+69,kinase,kinase,46
+71,enzyme,enzyme,47
+73,enzyme,enzyme,48
+75,kinase,kinase,49
+76,kinase,kinase,50
+77,enzyme,enzyme,51
+78,enzyme,nuclear receptor,52
+79,enzyme,epigenetic regulator,54
+81,epigenetic regulator,epigenetic regulator,54
+82,epigenetic regulator,enzyme,55
+83,kinase,kinase,56
+84,kinase,kinase,574
+85,enzyme,enzyme,58
+86,kinase,kinase,418
+87,enzyme,enzyme,48
+91,kinase,kinase,61
+92,enzyme,enzyme,62
+94,epigenetic regulator,enzyme,63
+95,kinase,kinase,64
+96,kinase,kinase,162
+98,enzyme,enzyme,66
+100,kinase,kinase,67
+101,kinase,kinase,68
+103,enzyme,enzyme,69
+104,enzyme,enzyme,70
+105,epigenetic regulator,epigenetic regulator,71
+107,enzyme,enzyme,72
+108,kinase,kinase,74
+109,kinase,kinase,74
+110,enzyme,enzyme,75
+111,enzyme,enzyme,291
+113,kinase,kinase,77
+114,enzyme,enzyme,78
+115,enzyme,enzyme,521
+116,kinase,kinase,82
+118,enzyme,enzyme,81
+120,kinase,kinase,82
+121,kinase,kinase,162
+122,enzyme,epigenetic regulator,84
+123,enzyme,enzyme,176
+124,kinase,kinase,86
+125,enzyme,enzyme,87
+126,enzyme,enzyme,88
+127,kinase,kinase,162
+128,kinase,kinase,150
+132,enzyme,enzyme,91
+133,kinase,kinase,92
+134,kinase,kinase,92
+136,enzyme,epigenetic regulator,94
+137,kinase,kinase,117
+139,kinase,kinase,96
+140,GPCR,GPCR,97
+141,enzyme,enzyme,250
+142,GPCR,GPCR,99
+143,GPCR,GPCR,99
+144,enzyme,nuclear receptor,101
+145,kinase,kinase,162
+146,enzyme,enzyme,103
+147,kinase,kinase,46
+149,enzyme,enzyme,105
+150,enzyme,enzyme,106
+152,kinase,kinase,519
+153,enzyme,enzyme,108
+156,kinase,kinase,109
+159,enzyme,GPCR,110
+160,kinase,kinase,111
+161,epigenetic regulator,enzyme,112
+164,kinase,kinase,162
+167,kinase,kinase,411
+170,kinase,kinase,115
+171,kinase,kinase,116
+172,kinase,kinase,117
+173,enzyme,epigenetic regulator,118
+174,epigenetic regulator,enzyme,119
+177,kinase,kinase,120
+179,enzyme,enzyme,121
+180,nuclear receptor,nuclear receptor,139
+182,enzyme,enzyme,521
+183,kinase,kinase,109
+185,kinase,kinase,109
+186,nuclear receptor,nuclear receptor,215
+187,enzyme,enzyme,127
+189,kinase,kinase,471
+190,kinase,kinase,665
+191,kinase,kinase,578
+192,kinase,kinase,136
+193,kinase,kinase,132
+194,enzyme,epigenetic regulator,133
+196,kinase,kinase,162
+198,kinase,kinase,149
+199,kinase,kinase,136
+200,enzyme,enzyme,137
+201,GPCR,GPCR,183
+203,nuclear receptor,nuclear receptor,139
+207,kinase,kinase,82
+208,kinase,kinase,136
+209,enzyme,enzyme,142
+213,epigenetic regulator,enzyme,143
+214,kinase,kinase,144
+216,kinase,kinase,145
+217,enzyme,epigenetic regulator,146
+218,enzyme,enzyme,147
+219,kinase,kinase,148
+220,kinase,kinase,149
+224,kinase,kinase,150
+225,enzyme,enzyme,151
+226,epigenetic regulator,epigenetic regulator,112
+227,enzyme,enzyme,153
+230,kinase,kinase,154
+231,nuclear receptor,nuclear receptor,155
+232,enzyme,kinase,491
+234,enzyme,enzyme,158
+235,enzyme,enzyme,158
+236,enzyme,epigenetic regulator,159
+238,epigenetic regulator,epigenetic regulator,160
+239,kinase,kinase,161
+240,kinase,kinase,162
+241,kinase,kinase,163
+242,kinase,kinase,163
+243,kinase,kinase,165
+244,GPCR,GPCR,166
+245,kinase,kinase,243
+246,kinase,kinase,682
+247,epigenetic regulator,epigenetic regulator,227
+249,enzyme,enzyme,170
+250,kinase,kinase,243
+251,GPCR,GPCR,690
+253,GPCR,GPCR,173
+255,enzyme,enzyme,174
+256,kinase,kinase,175
+259,enzyme,enzyme,176
+260,kinase,kinase,177
+261,GPCR,GPCR,281
+262,kinase,kinase,82
+263,GPCR,GPCR,281
+265,GPCR,GPCR,183
+266,GPCR,GPCR,183
+267,GPCR,GPCR,183
+268,enzyme,enzyme,184
+269,enzyme,enzyme,185
+270,GPCR,GPCR,331
+271,GPCR,GPCR,331
+274,epigenetic regulator,epigenetic regulator,188
+275,nuclear receptor,nuclear receptor,155
+276,enzyme,enzyme,190
+277,kinase,kinase,191
+278,kinase,kinase,193
+279,kinase,kinase,193
+280,epigenetic regulator,enzyme,194
+281,GPCR,GPCR,281
+282,GPCR,GPCR,281
+283,nuclear receptor,nuclear receptor,197
+284,kinase,kinase,198
+285,kinase,kinase,74
+286,GPCR,GPCR,281
+287,nuclear receptor,nuclear receptor,139
+288,nuclear receptor,nuclear receptor,139
+289,nuclear receptor,nuclear receptor,139
+290,kinase,kinase,30
+293,GPCR,GPCR,331
+294,GPCR,GPCR,331
+295,kinase,kinase,426
+296,kinase,kinase,86
+297,GPCR,GPCR,209
+298,kinase,kinase,211
+299,kinase,kinase,211
+301,GPCR,GPCR,281
+303,kinase,kinase,418
+305,enzyme,enzyme,214
+306,nuclear receptor,nuclear receptor,215
+307,kinase,kinase,216
+308,GPCR,GPCR,281
+309,enzyme,enzyme,218
+310,GPCR,GPCR,219
+311,kinase,kinase,220
+313,GPCR,GPCR,221
+314,enzyme,enzyme,222
+315,enzyme,enzyme,223
+316,epigenetic regulator,enzyme,224
+317,enzyme,epigenetic regulator,225
+318,enzyme,enzyme,226
+319,epigenetic regulator,epigenetic regulator,227
+320,kinase,kinase,274
+321,GPCR,GPCR,281
+322,kinase,kinase,230
+324,kinase,kinase,231
+327,kinase,kinase,232
+329,GPCR,GPCR,233
+330,kinase,kinase,544
+331,kinase,kinase,682
+332,enzyme,enzyme,491
+333,GPCR,GPCR,209
+334,kinase,kinase,376
+335,kinase,kinase,556
+336,enzyme,enzyme,292
+337,kinase,kinase,162
+338,kinase,kinase,243
+339,kinase,kinase,243
+340,kinase,kinase,162
+342,epigenetic regulator,epigenetic regulator,245
+343,enzyme,GPCR,246
+344,enzyme,enzyme,247
+346,kinase,kinase,248
+347,kinase,kinase,82
+348,enzyme,enzyme,250
+351,epigenetic regulator,epigenetic regulator,251
+352,kinase,kinase,556
+353,GPCR,GPCR,281
+354,epigenetic regulator,epigenetic regulator,254
+355,kinase,kinase,287
+356,GPCR,GPCR,281
+357,GPCR,GPCR,281
+358,epigenetic regulator,nuclear receptor,258
+359,enzyme,enzyme,259
+362,GPCR,GPCR,281
+363,enzyme,kinase,261
+364,nuclear receptor,nuclear receptor,262
+365,kinase,kinase,284
+366,nuclear receptor,nuclear receptor,683
+368,GPCR,GPCR,472
+371,enzyme,enzyme,266
+372,kinase,kinase,267
+373,kinase,kinase,268
+374,kinase,kinase,269
+375,kinase,kinase,162
+376,kinase,kinase,271
+377,epigenetic regulator,epigenetic regulator,272
+378,enzyme,enzyme,273
+379,kinase,kinase,274
+383,kinase,kinase,275
+384,GPCR,GPCR,281
+385,GPCR,GPCR,281
+386,enzyme,enzyme,278
+388,enzyme,enzyme,279
+389,nuclear receptor,nuclear receptor,280
+390,GPCR,GPCR,281
+391,GPCR,GPCR,281
+393,GPCR,GPCR,283
+396,kinase,kinase,284
+397,nuclear receptor,nuclear receptor,285
+398,kinase,kinase,286
+400,kinase,kinase,287
+401,enzyme,enzyme,288
+402,kinase,kinase,295
+403,kinase,kinase,295
+405,enzyme,enzyme,291
+406,enzyme,enzyme,292
+408,kinase,kinase,293
+409,GPCR,GPCR,281
+411,kinase,kinase,295
+412,GPCR,GPCR,331
+416,enzyme,epigenetic regulator,297
+418,GPCR,GPCR,321
+419,kinase,kinase,299
+420,kinase,kinase,533
+423,enzyme,enzyme,301
+424,kinase,kinase,697
+425,kinase,kinase,697
+426,kinase,kinase,697
+427,kinase,kinase,697
+428,kinase,kinase,697
+429,kinase,kinase,307
+430,kinase,kinase,177
+431,kinase,kinase,309
+432,kinase,kinase,117
+433,enzyme,enzyme,311
+434,enzyme,enzyme,312
+435,enzyme,enzyme,313
+436,enzyme,epigenetic regulator,314
+437,epigenetic regulator,enzyme,315
+438,nuclear receptor,nuclear receptor,683
+440,kinase,kinase,318
+441,kinase,kinase,318
+442,GPCR,GPCR,319
+443,kinase,kinase,697
+445,GPCR,GPCR,321
+446,epigenetic regulator,enzyme,322
+447,epigenetic regulator,enzyme,322
+448,enzyme,enzyme,324
+449,kinase,kinase,325
+453,kinase,kinase,697
+454,kinase,kinase,519
+455,kinase,kinase,330
+456,kinase,kinase,330
+457,kinase,kinase,330
+459,GPCR,GPCR,331
+460,kinase,kinase,150
+461,kinase,kinase,372
+462,enzyme,epigenetic regulator,334
+464,kinase,kinase,528
+465,GPCR,GPCR,464
+466,GPCR,GPCR,337
+468,GPCR,GPCR,347
+469,GPCR,GPCR,339
+470,GPCR,GPCR,321
+471,kinase,kinase,408
+472,epigenetic regulator,enzyme,342
+473,enzyme,enzyme,343
+474,kinase,kinase,344
+475,enzyme,enzyme,345
+476,GPCR,GPCR,281
+478,GPCR,GPCR,347
+479,kinase,kinase,697
+480,enzyme,enzyme,349
+481,enzyme,enzyme,350
+482,enzyme,enzyme,351
+483,kinase,kinase,697
+484,GPCR,GPCR,353
+486,GPCR,enzyme,354
+487,kinase,kinase,528
+488,enzyme,enzyme,356
+491,enzyme,enzyme,357
+494,enzyme,enzyme,358
+496,enzyme,nuclear receptor,659
+498,kinase,kinase,360
+499,enzyme,enzyme,540
+500,enzyme,enzyme,362
+501,kinase,kinase,363
+503,enzyme,enzyme,364
+504,enzyme,enzyme,365
+506,enzyme,epigenetic regulator,366
+507,enzyme,enzyme,367
+509,enzyme,enzyme,368
+510,enzyme,enzyme,369
+511,enzyme,enzyme,369
+512,enzyme,enzyme,371
+513,kinase,kinase,372
+514,GPCR,GPCR,281
+515,kinase,kinase,697
+516,kinase,kinase,622
+517,kinase,kinase,376
+519,enzyme,enzyme,377
+520,kinase,kinase,378
+521,epigenetic regulator,epigenetic regulator,379
+522,enzyme,enzyme,380
+523,enzyme,enzyme,381
+524,enzyme,enzyme,540
+525,enzyme,enzyme,383
+526,kinase,kinase,384
+527,enzyme,enzyme,385
+532,enzyme,enzyme,673
+533,kinase,kinase,387
+534,kinase,kinase,544
+537,epigenetic regulator,epigenetic regulator,389
+539,enzyme,enzyme,390
+541,kinase,kinase,538
+544,kinase,kinase,149
+545,GPCR,GPCR,393
+546,GPCR,GPCR,393
+547,enzyme,enzyme,395
+548,enzyme,enzyme,396
+549,GPCR,enzyme,397
+551,enzyme,enzyme,399
+552,enzyme,enzyme,399
+554,enzyme,enzyme,400
+555,enzyme,enzyme,401
+556,enzyme,enzyme,402
+557,enzyme,enzyme,621
+558,kinase,kinase,275
+559,enzyme,enzyme,405
+560,enzyme,enzyme,406
+562,kinase,kinase,408
+563,kinase,kinase,408
+564,kinase,kinase,409
+565,enzyme,enzyme,521
+566,kinase,kinase,411
+567,enzyme,enzyme,521
+568,enzyme,enzyme,413
+569,kinase,kinase,414
+570,enzyme,enzyme,415
+571,kinase,kinase,639
+573,GPCR,GPCR,495
+575,kinase,kinase,418
+576,enzyme,enzyme,419
+577,kinase,kinase,430
+578,kinase,kinase,430
+579,GPCR,GPCR,422
+581,kinase,kinase,177
+584,enzyme,enzyme,424
+585,epigenetic regulator,epigenetic regulator,558
+586,kinase,kinase,426
+587,enzyme,enzyme,427
+588,enzyme,epigenetic regulator,428
+589,kinase,kinase,429
+590,kinase,kinase,430
+591,kinase,kinase,431
+592,kinase,kinase,432
+595,GPCR,GPCR,433
+596,kinase,kinase,434
+597,GPCR,GPCR,281
+598,enzyme,enzyme,436
+599,enzyme,enzyme,437
+601,GPCR,GPCR,459
+602,kinase,kinase,572
+603,kinase,kinase,30
+604,kinase,kinase,441
+605,enzyme,epigenetic regulator,442
+606,enzyme,enzyme,443
+607,GPCR,GPCR,444
+608,enzyme,epigenetic regulator,445
+609,enzyme,epigenetic regulator,446
+610,enzyme,enzyme,447
+611,enzyme,epigenetic regulator,659
+614,kinase,kinase,449
+616,enzyme,epigenetic regulator,450
+617,kinase,kinase,30
+618,enzyme,enzyme,452
+620,GPCR,GPCR,97
+621,enzyme,enzyme,454
+622,kinase,kinase,86
+623,GPCR,GPCR,281
+624,enzyme,enzyme,457
+628,enzyme,enzyme,458
+629,GPCR,GPCR,459
+630,GPCR,GPCR,459
+631,GPCR,GPCR,464
+632,enzyme,enzyme,462
+633,GPCR,GPCR,97
+634,GPCR,GPCR,464
+635,kinase,kinase,465
+637,kinase,kinase,528
+638,kinase,kinase,467
+639,enzyme,enzyme,468
+640,enzyme,enzyme,469
+641,nuclear receptor,nuclear receptor,470
+642,kinase,kinase,471
+643,GPCR,GPCR,472
+645,enzyme,enzyme,474
+646,enzyme,enzyme,474
+647,enzyme,enzyme,475
+649,enzyme,enzyme,476
+652,kinase,kinase,82
+654,enzyme,epigenetic regulator,478
+655,kinase,kinase,530
+657,GPCR,GPCR,353
+658,kinase,kinase,275
+659,enzyme,enzyme,482
+662,kinase,kinase,177
+663,kinase,kinase,177
+665,kinase,kinase,519
+666,enzyme,enzyme,486
+667,enzyme,enzyme,487
+669,GPCR,GPCR,495
+670,kinase,kinase,489
+671,enzyme,enzyme,490
+672,enzyme,kinase,491
+673,enzyme,kinase,491
+674,GPCR,GPCR,495
+675,enzyme,enzyme,494
+676,GPCR,GPCR,495
+677,enzyme,epigenetic regulator,496
+678,kinase,kinase,418
+682,kinase,kinase,498
+683,kinase,kinase,499
+684,enzyme,enzyme,500
+686,kinase,kinase,501
+691,GPCR,GPCR,502
+692,kinase,epigenetic regulator,503
+693,enzyme,enzyme,504
+694,enzyme,enzyme,505
+695,enzyme,enzyme,506
+696,kinase,kinase,82
+698,kinase,kinase,508
+700,kinase,kinase,509
+701,enzyme,enzyme,510
+702,enzyme,enzyme,511
+703,enzyme,enzyme,170
+704,enzyme,enzyme,513
+705,kinase,kinase,700
+707,kinase,kinase,700
+708,kinase,kinase,516
+709,kinase,kinase,516
+710,enzyme,enzyme,518
+711,kinase,kinase,519
+712,enzyme,enzyme,258
+713,enzyme,enzyme,521
+714,enzyme,enzyme,475
+715,enzyme,enzyme,475
+716,kinase,kinase,524
+719,GPCR,enzyme,525
+720,enzyme,enzyme,526
+724,enzyme,enzyme,527
+725,kinase,kinase,528
+728,kinase,kinase,162
+729,kinase,kinase,530
+730,kinase,kinase,530
+735,enzyme,enzyme,554
+736,kinase,kinase,533
+737,GPCR,GPCR,534
+738,kinase,kinase,528
+739,kinase,kinase,562
+740,enzyme,enzyme,521
+741,kinase,kinase,538
+742,epigenetic regulator,enzyme,539
+743,enzyme,enzyme,540
+744,enzyme,enzyme,540
+745,kinase,kinase,544
+746,kinase,kinase,544
+747,kinase,kinase,544
+749,enzyme,epigenetic regulator,146
+752,epigenetic regulator,nuclear receptor,546
+753,kinase,kinase,50
+755,enzyme,enzyme,548
+756,kinase,kinase,549
+757,enzyme,enzyme,550
+758,enzyme,enzyme,551
+759,enzyme,enzyme,553
+760,enzyme,enzyme,553
+761,enzyme,enzyme,554
+762,epigenetic regulator,epigenetic regulator,555
+763,kinase,kinase,556
+764,epigenetic regulator,epigenetic regulator,557
+765,epigenetic regulator,epigenetic regulator,558
+766,kinase,kinase,559
+767,kinase,kinase,697
+769,enzyme,enzyme,561
+770,kinase,kinase,562
+771,GPCR,GPCR,563
+772,GPCR,GPCR,281
+773,kinase,kinase,633
+774,kinase,kinase,566
+776,kinase,kinase,567
+777,kinase,kinase,568
+778,kinase,kinase,572
+779,kinase,enzyme,570
+780,kinase,kinase,572
+781,kinase,kinase,572
+782,epigenetic regulator,enzyme,573
+783,kinase,kinase,574
+786,enzyme,epigenetic regulator,575
+788,GPCR,GPCR,472
+789,kinase,kinase,577
+790,kinase,kinase,578
+792,GPCR,GPCR,97
+793,kinase,kinase,580
+797,enzyme,enzyme,581
+799,kinase,kinase,587
+801,kinase,kinase,568
+802,kinase,kinase,82
+803,kinase,kinase,82
+804,kinase,kinase,587
+805,kinase,kinase,587
+806,enzyme,epigenetic regulator,588
+807,kinase,kinase,589
+808,kinase,kinase,590
+809,enzyme,enzyme,521
+810,enzyme,enzyme,592
+811,enzyme,enzyme,593
+812,enzyme,enzyme,594
+814,enzyme,enzyme,595
+818,kinase,kinase,596
+819,enzyme,enzyme,597
+820,kinase,kinase,568
+821,kinase,kinase,568
+822,kinase,kinase,600
+824,epigenetic regulator,epigenetic regulator,601
+827,nuclear receptor,nuclear receptor,602
+829,enzyme,enzyme,214
+831,kinase,kinase,697
+832,GPCR,GPCR,281
+833,enzyme,enzyme,606
+834,enzyme,enzyme,607
+836,kinase,kinase,567
+837,epigenetic regulator,enzyme,609
+838,enzyme,enzyme,610
+839,enzyme,enzyme,611
+840,enzyme,enzyme,395
+841,epigenetic regulator,epigenetic regulator,613
+842,kinase,kinase,46
+844,enzyme,epigenetic regulator,615
+845,kinase,kinase,568
+846,enzyme,epigenetic regulator,617
+847,epigenetic regulator,enzyme,618
+852,enzyme,enzyme,619
+854,kinase,kinase,640
+855,enzyme,enzyme,621
+856,kinase,kinase,622
+857,kinase,kinase,568
+859,enzyme,enzyme,624
+860,kinase,kinase,625
+862,kinase,kinase,46
+863,kinase,kinase,627
+864,epigenetic regulator,epigenetic regulator,628
+865,kinase,kinase,629
+866,kinase,kinase,568
+867,nuclear receptor,nuclear receptor,215
+868,epigenetic regulator,epigenetic regulator,632
+869,kinase,kinase,633
+870,enzyme,enzyme,634
+871,enzyme,enzyme,635
+872,kinase,kinase,426
+873,epigenetic regulator,epigenetic regulator,558
+874,kinase,kinase,67
+876,kinase,kinase,639
+877,kinase,kinase,640
+878,kinase,kinase,641
+880,enzyme,enzyme,643
+881,enzyme,enzyme,643
+882,kinase,kinase,633
+883,GPCR,GPCR,645
+884,epigenetic regulator,enzyme,224
+885,kinase,kinase,267
+886,epigenetic regulator,enzyme,648
+887,nuclear receptor,nuclear receptor,139
+888,kinase,kinase,268
+892,enzyme,enzyme,674
+894,kinase,kinase,652
+895,enzyme,epigenetic regulator,653
+896,enzyme,enzyme,654
+898,GPCR,GPCR,166
+899,enzyme,enzyme,658
+900,enzyme,enzyme,658
+901,enzyme,enzyme,658
+902,enzyme,nuclear receptor,659
+903,enzyme,enzyme,660
+904,enzyme,enzyme,661
+908,GPCR,GPCR,97
+910,enzyme,enzyme,663
+911,nuclear receptor,nuclear receptor,664
+912,kinase,kinase,665
+914,enzyme,enzyme,666
+916,nuclear receptor,nuclear receptor,602
+917,kinase,kinase,411
+918,enzyme,enzyme,669
+920,enzyme,enzyme,670
+921,kinase,kinase,671
+922,epigenetic regulator,epigenetic regulator,672
+923,enzyme,enzyme,673
+924,enzyme,enzyme,674
+925,kinase,kinase,675
+926,enzyme,enzyme,676
+927,nuclear receptor,nuclear receptor,139
+928,enzyme,enzyme,678
+929,kinase,epigenetic regulator,679
+930,enzyme,epigenetic regulator,680
+932,kinase,kinase,418
+933,kinase,kinase,682
+934,nuclear receptor,nuclear receptor,683
+936,kinase,kinase,633
+937,GPCR,kinase,685
+938,enzyme,enzyme,686
+939,enzyme,enzyme,687
+940,enzyme,enzyme,688
+941,nuclear receptor,nuclear receptor,139
+943,GPCR,GPCR,690
+944,enzyme,enzyme,691
+945,GPCR,GPCR,459
+946,enzyme,epigenetic regulator,693
+947,enzyme,enzyme,694
+948,kinase,kinase,698
+949,enzyme,enzyme,717
+950,kinase,kinase,697
+951,kinase,kinase,698
+952,kinase,kinase,533
+953,kinase,kinase,700
+954,epigenetic regulator,enzyme,701
+955,kinase,kinase,46
+956,enzyme,enzyme,703
+958,enzyme,enzyme,704
+959,GPCR,GPCR,705
+960,enzyme,enzyme,174
+961,enzyme,enzyme,707
+962,GPCR,GPCR,708
+963,enzyme,enzyme,709
+964,GPCR,GPCR,710
+965,GPCR,GPCR,712
+966,GPCR,GPCR,712
+968,kinase,kinase,533
+970,kinase,kinase,714
+972,epigenetic regulator,enzyme,715
+973,kinase,kinase,2
+978,enzyme,enzyme,717
+983,kinase,kinase,718
+984,GPCR,GPCR,719

@@ -1,0 +1,227 @@
+{
+  "split": "mmseqs2",
+  "identity": 0.3,
+  "n": 720,
+  "models_1536-d": [
+    {
+      "model": "majority guess",
+      "mean": 0.20666666666666667,
+      "std": 0.017593288763724915
+    },
+    {
+      "model": "sequence length only",
+      "mean": 0.36524437168836454,
+      "std": 0.0600139051545757
+    },
+    {
+      "model": "kNN, cosine (k=5)",
+      "mean": 0.7674389738528489,
+      "std": 0.05847542578767873
+    },
+    {
+      "model": "logistic regression",
+      "mean": 0.8338971848647361,
+      "std": 0.06642915780453529
+    },
+    {
+      "model": "linear SVM",
+      "mean": 0.8341150240850753,
+      "std": 0.06764873576928611
+    },
+    {
+      "model": "kernel SVM (RBF)",
+      "mean": 0.837845477540098,
+      "std": 0.06643796229669731
+    }
+  ],
+  "models_segment A": [
+    {
+      "model": "majority guess",
+      "mean": 0.20666666666666667,
+      "std": 0.017593288763724915
+    },
+    {
+      "model": "sequence length only",
+      "mean": 0.36524437168836454,
+      "std": 0.0600139051545757
+    },
+    {
+      "model": "kNN, cosine (k=5)",
+      "mean": 0.7954943534874004,
+      "std": 0.06988880303868593
+    },
+    {
+      "model": "logistic regression",
+      "mean": 0.8438680893418753,
+      "std": 0.06788295939791016
+    },
+    {
+      "model": "kernel SVM (RBF)",
+      "mean": 0.8526942856659109,
+      "std": 0.06277039352871736
+    },
+    {
+      "model": "linear SVM",
+      "mean": 0.8544431625543427,
+      "std": 0.06016686677457795
+    }
+  ],
+  "per_class": [
+    {
+      "index": "GPCR",
+      "precision": 0.978494623655914,
+      "recall": 0.9479166666666666,
+      "f1-score": 0.9629629629629629,
+      "support": 96.0
+    },
+    {
+      "index": "enzyme",
+      "precision": 0.8884297520661157,
+      "recall": 0.8431372549019608,
+      "f1-score": 0.8651911468812877,
+      "support": 255.0
+    },
+    {
+      "index": "epigenetic regulator",
+      "precision": 0.45,
+      "recall": 0.54,
+      "f1-score": 0.4909090909090909,
+      "support": 50.0
+    },
+    {
+      "index": "kinase",
+      "precision": 0.9830508474576272,
+      "recall": 0.9863945578231292,
+      "f1-score": 0.9847198641765704,
+      "support": 294.0
+    },
+    {
+      "index": "nuclear receptor",
+      "precision": 0.8,
+      "recall": 0.96,
+      "f1-score": 0.8727272727272727,
+      "support": 25.0
+    },
+    {
+      "index": "accuracy",
+      "precision": 0.8986111111111111,
+      "recall": 0.8986111111111111,
+      "f1-score": 0.8986111111111111,
+      "support": 0.8986111111111111
+    },
+    {
+      "index": "macro avg",
+      "precision": 0.8199950446359313,
+      "recall": 0.8554896958783512,
+      "f1-score": 0.8353020675314369,
+      "support": 720.0
+    },
+    {
+      "index": "weighted avg",
+      "precision": 0.9055583608338468,
+      "recall": 0.8986111111111111,
+      "f1-score": 0.901304810181557,
+      "support": 720.0
+    }
+  ],
+  "homolog_analysis": {
+    "identity_threshold": 0.3,
+    "n_with_homolog": 542,
+    "n_without_homolog": 178,
+    "with_homolog_sequence_1nn": 0.9773573390296002,
+    "with_homolog_embedding_1nn": 0.8963495115071064,
+    "no_homolog_svm_balanced": 0.5677321504786293,
+    "no_homolog_svm_accuracy": 0.7865168539325843,
+    "no_homolog_trivial_balanced": 0.25,
+    "no_homolog_trivial_accuracy": 0.06179775280898876,
+    "all_hybrid": 0.9210256102440976,
+    "all_svm": 0.8554896958783512,
+    "by_method": {
+      "sequence_1nn": {
+        "with_homolog": {
+          "accuracy": 0.9870848708487084,
+          "balanced": 0.9773573390296002,
+          "n": 542
+        },
+        "no_homolog": {
+          "accuracy": 0.20786516853932585,
+          "balanced": 0.44632949210413997,
+          "n": 178
+        },
+        "all": {
+          "accuracy": 0.7944444444444444,
+          "balanced": 0.8300806322529011,
+          "n": 720
+        }
+      },
+      "embedding_1nn": {
+        "with_homolog": {
+          "accuracy": 0.940959409594096,
+          "balanced": 0.8963495115071064,
+          "n": 542
+        },
+        "no_homolog": {
+          "accuracy": 0.797752808988764,
+          "balanced": 0.5682885189927442,
+          "n": 178
+        },
+        "all": {
+          "accuracy": 0.9055555555555556,
+          "balanced": 0.8574440776310525,
+          "n": 720
+        }
+      },
+      "embedding_svm": {
+        "with_homolog": {
+          "accuracy": 0.9354243542435424,
+          "balanced": 0.8679622776247513,
+          "n": 542
+        },
+        "no_homolog": {
+          "accuracy": 0.7865168539325843,
+          "balanced": 0.5677321504786293,
+          "n": 178
+        },
+        "all": {
+          "accuracy": 0.8986111111111111,
+          "balanced": 0.8554896958783512,
+          "n": 720
+        }
+      },
+      "hybrid": {
+        "with_homolog": {
+          "accuracy": 0.9870848708487084,
+          "balanced": 0.9773573390296002,
+          "n": 542
+        },
+        "no_homolog": {
+          "accuracy": 0.7865168539325843,
+          "balanced": 0.5677321504786293,
+          "n": 178
+        },
+        "all": {
+          "accuracy": 0.9375,
+          "balanced": 0.9210256102440976,
+          "n": 720
+        }
+      },
+      "majority": {
+        "with_homolog": {
+          "accuracy": 0.522140221402214,
+          "balanced": 0.2,
+          "n": 542
+        },
+        "no_homolog": {
+          "accuracy": 0.06179775280898876,
+          "balanced": 0.25,
+          "n": 178
+        },
+        "all": {
+          "accuracy": 0.4083333333333333,
+          "balanced": 0.2,
+          "n": 720
+        }
+      }
+    }
+  }
+}

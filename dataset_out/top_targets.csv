@@ -1,0 +1,26 @@
+protein_name,group,subgroup,ligands,pairs,median_pKd
+Nuclear receptor ROR-gamma,nuclear receptor,NR1,345,345,7.853871964321762
+Prolyl endopeptidase FAP,enzyme,3.4.21,121,121,10.2839966563652
+Bromodomain-containing protein 4,epigenetic regulator,Belongs to the BET family,93,94,6.879654447483137
+GTPase KRas,enzyme,3.6.5,91,93,6.705533773838408
+Replicase polyprotein 1ab,unassigned,viral polyprotein,90,90,5.572925956092856
+Son of sevenless homolog 1,unassigned,unassigned,77,77,7.152427340857888
+IgG receptor FcRn large subunit p51,unassigned,unassigned,71,71,5.610924374808178
+,unassigned,unassigned,58,58,5.887914824155409
+Replicase polyprotein 1a,unassigned,viral polyprotein,52,69,5.4089353929735005
+"[Pyruvate dehydrogenase (acetyl-transferring)] kinase isozyme 2, mitochondrial",enzyme,2.7.11,49,49,7.045757490560675
+Glutamate carboxypeptidase 2,enzyme,3.4.17,47,47,8.986178441945546
+Lysine-specific histone demethylase 1A,enzyme,1.14.11,46,46,6.468709007885918
+Acetylcholinesterase,enzyme,3.1.1,44,44,4.554677731852376
+Receptor-type tyrosine-protein kinase FLT3,kinase,TK,44,44,8.607672912304244
+Focal adhesion kinase 1,kinase,TK,42,42,8.076831443935097
+Epidermal growth factor receptor,kinase,TK,39,40,7.378480975656853
+Poly [ADP-ribose] polymerase 1,enzyme,2.4.2,39,40,7.392642683904553
+Dual specificity tyrosine-phosphorylation-regulated kinase 1A,kinase,CMGC,37,37,7.920818753952375
+L-lactate dehydrogenase A chain,enzyme,1.1.1,35,35,5.522878745280337
+Endothelial PAS domain-containing protein 1,unassigned,unassigned,34,34,6.080921907623926
+Dual specificity protein kinase CLK1,kinase,CMGC,33,33,8.130768280269024
+Glycogen synthase kinase-3 beta,kinase,CMGC,32,32,6.0827006455707195
+Aurora kinase B,kinase,other/unassigned,32,32,8.119788758288394
+Heat shock protein HSP 90-beta,unassigned,unassigned,32,32,6.474493237013725
+Mitogen-activated protein kinase 14,kinase,CMGC,31,31,8.356547323513812

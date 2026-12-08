@@ -1,0 +1,23 @@
+# Rebuilt, not stored
+.venv-arm/
+.model_cache/
+tools/
+hypothesis1_out/mmseqs/
+hypothesis1_out/mmseqs_homolog/
+hypothesis1_out/mmseqs_cluster/
+.env
+
+# Not published: BindingDB input and record-level data derived from it
+BindingDB_5000_matched_pairs/
+labels/
+hypothesis1_out/proteins.csv
+hypothesis1_out/proteins_labelled.csv
+molecular_out/molecules.csv
+dataset_out/ligand_properties.csv
+dataset_out/scaffold_families.csv
+dataset_out/promiscuous_ligands.csv
+
+# Noise
+.DS_Store
+__pycache__/
+*.pyc

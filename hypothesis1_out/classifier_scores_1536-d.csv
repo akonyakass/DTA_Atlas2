@@ -1,0 +1,91 @@
+model,repeat,fold,balanced_accuracy
+majority guess,0,0,0.2
+sequence length only,0,0,0.23616450216450216
+"kNN, cosine (k=5)",0,0,0.712935064935065
+logistic regression,0,0,0.7526233766233765
+linear SVM,0,0,0.7313246753246754
+kernel SVM (RBF),0,0,0.7313246753246754
+majority guess,0,1,0.2
+sequence length only,0,1,0.3325948345439871
+"kNN, cosine (k=5)",0,1,0.7349112187247779
+logistic regression,0,1,0.8667857142857143
+linear SVM,0,1,0.8351190476190476
+kernel SVM (RBF),0,1,0.9067857142857143
+majority guess,0,2,0.2
+sequence length only,0,2,0.48946259220231825
+"kNN, cosine (k=5)",0,2,0.8369336143308747
+logistic regression,0,2,0.9013962065331927
+linear SVM,0,2,0.8994731296101157
+kernel SVM (RBF),0,2,0.9099051633298207
+majority guess,0,3,0.2
+sequence length only,0,3,0.41896103896103903
+"kNN, cosine (k=5)",0,3,0.8766233766233766
+logistic regression,0,3,0.8704545454545455
+linear SVM,0,3,0.8993506493506495
+kernel SVM (RBF),0,3,0.8902597402597403
+majority guess,0,4,0.25
+sequence length only,0,4,0.38634453781512607
+"kNN, cosine (k=5)",0,4,0.7053571428571429
+logistic regression,0,4,0.8094012605042017
+linear SVM,0,4,0.8297619047619048
+kernel SVM (RBF),0,4,0.8175595238095238
+majority guess,1,0,0.2
+sequence length only,1,0,0.35860723236663083
+"kNN, cosine (k=5)",1,0,0.659906910132474
+logistic regression,1,0,0.6972538489079843
+linear SVM,1,0,0.7005871822413176
+kernel SVM (RBF),1,0,0.7005871822413176
+majority guess,1,1,0.2
+sequence length only,1,1,0.34485714285714286
+"kNN, cosine (k=5)",1,1,0.7723463203463203
+logistic regression,1,1,0.8798441558441559
+linear SVM,1,1,0.8764675324675324
+kernel SVM (RBF),1,1,0.8621818181818182
+majority guess,1,2,0.2
+sequence length only,1,2,0.3709401709401709
+"kNN, cosine (k=5)",1,2,0.7234188034188034
+logistic regression,1,2,0.8505982905982906
+linear SVM,1,2,0.807008547008547
+kernel SVM (RBF),1,2,0.8268376068376068
+majority guess,1,3,0.2
+sequence length only,1,3,0.3506879432624113
+"kNN, cosine (k=5)",1,3,0.7935673758865248
+logistic regression,1,3,0.8255248226950354
+linear SVM,1,3,0.8452127659574469
+kernel SVM (RBF),1,3,0.8452127659574469
+majority guess,1,4,0.2
+sequence length only,1,4,0.40712496543005017
+"kNN, cosine (k=5)",1,4,0.7927478171545969
+logistic regression,1,4,0.848252011641842
+linear SVM,1,4,0.8548536209553159
+kernel SVM (RBF),1,4,0.8548536209553159
+majority guess,2,0,0.25
+sequence length only,2,0,0.4198051948051948
+"kNN, cosine (k=5)",2,0,0.7348124098124098
+logistic regression,2,0,0.7983405483405482
+linear SVM,2,0,0.8272907647907648
+kernel SVM (RBF),2,0,0.8216089466089467
+majority guess,2,1,0.2
+sequence length only,2,1,0.27731656184486375
+"kNN, cosine (k=5)",2,1,0.8347903563941299
+logistic regression,2,1,0.9377044025157233
+linear SVM,2,1,0.9442557651991613
+kernel SVM (RBF),2,1,0.9118029350104822
+majority guess,2,2,0.2
+sequence length only,2,2,0.341856495994427
+"kNN, cosine (k=5)",2,2,0.7498432601880878
+logistic regression,2,2,0.8632532218739115
+linear SVM,2,2,0.8487634970393592
+kernel SVM (RBF),2,2,0.8647509578544061
+majority guess,2,3,0.2
+sequence length only,2,3,0.36387141858839966
+"kNN, cosine (k=5)",2,3,0.76617749825297
+logistic regression,2,3,0.7276380153738644
+linear SVM,2,3,0.7351153039832286
+kernel SVM (RBF),2,3,0.742522711390636
+majority guess,2,4,0.2
+sequence length only,2,4,0.38007094354920434
+"kNN, cosine (k=5)",2,4,0.8172134387351779
+logistic regression,2,4,0.8793873517786561
+linear SVM,2,4,0.8771409749670619
+kernel SVM (RBF),2,4,0.8814888010540184

@@ -1,0 +1,52 @@
+{
+  "n_proteins": 751,
+  "k": 7,
+  "scores": [
+    {
+      "space": "embedding",
+      "method": "hierarchical, average linkage (k=7)",
+      "ARI": -0.032049070687437564,
+      "NMI": 0.16374893441049326,
+      "purity": 0.5019973368841545,
+      "clusters_found": 7
+    },
+    {
+      "space": "embedding",
+      "method": "hierarchical, complete linkage (k=7)",
+      "ARI": 0.12976170955890276,
+      "NMI": 0.27637495609583435,
+      "purity": 0.59254327563249,
+      "clusters_found": 7
+    },
+    {
+      "space": "embedding",
+      "method": "hierarchical, Ward (k=7)",
+      "ARI": 0.46518916224241014,
+      "NMI": 0.5744185056884594,
+      "purity": 0.8255659121171771,
+      "clusters_found": 7
+    },
+    {
+      "space": "embedding",
+      "method": "k-means (k=7)",
+      "ARI": 0.38855838997017345,
+      "NMI": 0.5398374468909233,
+      "purity": 0.8388814913448736,
+      "clusters_found": 7
+    },
+    {
+      "space": "sequence identity (MMseqs2)",
+      "method": "hierarchical, average linkage (k=7)",
+      "ARI": 0.7323558698475895,
+      "NMI": 0.7326427877894862,
+      "purity": 0.8548601864181092,
+      "clusters_found": 7
+    }
+  ],
+  "shuffle_baseline": {
+    "ARI": -0.0003083693646595976,
+    "ARI_p95": 0.00597760249345111
+  },
+  "best_k": 3,
+  "best_ARI": 0.5763300821364269
+}
